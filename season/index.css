@@ -1,0 +1,31 @@
+body{
+    background-color: rebeccapurple;
+    min-height: 100px;
+   display: grid;
+   place-items: center;
+} 
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+.input-wrapper{
+       display: inline-flex;
+       border: solid red;
+       gap: 5px;
+       padding: 10px;
+
+     input{
+        background-color: transparent;
+        outline: none;
+         border: solid;
+         color: white;
+         width: 259px;
+         padding: 8px;
+
+     }
+}
+button{
+    border: none;
+   cursor: pointer;
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Grade Checker</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 300px;
+    }
+
+    input {
+      width: 80%;
+      padding: 10px;
+      margin: 10px 0;
+      font-size: 16px;
+    }
+
+    button {
+      padding: 10px 20px;
+      background: green;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    button:hover {
+      background: darkgreen;
+    }
+
+    #result {
+      margin-top: 20px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <h2>Grade Checker</h2>
+
+    <input type="number" id="score" placeholder="Enter score (0-100)">
+    <br>
+    <button onclick="checkGrade()">Check Grade</button>
+
+    <div id="result"></div>
+  </div>
+
+  <script>
+ function checkGrade() {
+  let score = document.getElementById("score").value;
+  score = Number(score);
+
+  // Check invalid first
+  if (score < 0 || score > 100) {
+    console.log("Invalid score!");
+  } 
+  else if (score >= 80) {
+    console.log("Grade: A");
+  } 
+  else if (score >= 70) {
+    console.log("Grade: B");
+  } 
+  else if (score >= 60) {
+    console.log("Grade: C");
+  } 
+  else if (score >= 50) {
+    console.log("Grade: D");
+  } 
+  else if (score >= 0 && score <= 49) {
+    console.log("Grade: F");
+  }
+}
+  </script>
+
+</body>
+</html>
